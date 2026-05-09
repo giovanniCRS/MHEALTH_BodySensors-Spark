@@ -1,0 +1,3 @@
+v1
+{"path":"file:///C:/Users/gioca/ModelliETecnichePerBigData/ProgettoMTBD/mhealth_streaming/output/streaming/part-00000-abe9f339-931b-426b-a363-8f6c784b4645-c000.snappy.parquet","size":14868,"isDir":false,"modificationTime":1778325248426,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/gioca/ModelliETecnichePerBigData/ProgettoMTBD/mhealth_streaming/output/streaming/part-00001-485f3fe9-8866-431e-a687-a845ac95c6a1-c000.snappy.parquet","size":16116,"isDir":false,"modificationTime":1778325248435,"blockReplication":1,"blockSize":33554432,"action":"add"}
