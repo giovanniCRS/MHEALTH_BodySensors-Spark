@@ -118,7 +118,7 @@ Spark UI disponibile su: `http://localhost:4040`
 
 ### Terminale 3 — Dashboard
 ```cmd
-streamlit run 3_dashboard.py
+python -m streamlit run 3_dashboard.py
 ```
 Poi apri: `http://localhost:8501`
 
